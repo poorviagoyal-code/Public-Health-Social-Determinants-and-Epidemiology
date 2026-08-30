@@ -1,0 +1,4 @@
+Best Model: Random Forest
+R2: 0.9903071135033324
+MSE: 0.6880126483783725
+Prediction File: random_forest_predictions.csv

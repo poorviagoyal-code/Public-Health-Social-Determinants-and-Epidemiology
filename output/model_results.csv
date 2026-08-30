@@ -1,0 +1,7 @@
+Model,R2,MSE,Prediction_File
+Random Forest,0.9903071135033324,0.6880126483783725,random_forest_predictions.csv
+Gradient Boosting,0.9780625874080661,1.557143719895485,gradient_boosting_predictions.csv
+Decision Tree,0.9720287779753515,1.9854307125307127,decision_tree_predictions.csv
+Neural Network,0.956799748943545,3.0664053633745705,neural_network_predictions.csv
+Linear Regression,0.9461105595065119,3.825136783176064,linear_regression_predictions.csv
+SVR,0.8995033008337445,7.133375612149385,svr_predictions.csv
