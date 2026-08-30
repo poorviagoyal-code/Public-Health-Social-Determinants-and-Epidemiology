@@ -1,2 +1,2 @@
 # Public-Health-Social-Determinants-and-Epidemiology
-Research on data from multiple platforms using machine learning
+The repository contains the computational work associated with the research study on Public Health:Social Determinants and Epidemology. The project applies data analysis and machine learning techniques to investigate patterns with public health and socioeconomic data. The repository contains the datasets used for the analysis, source code, and resulting outputs generated during the research project. The purpose of this repository is to provide a transparent and reproducible record of the computational analysis supporting the research.
